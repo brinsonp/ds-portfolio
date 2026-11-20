@@ -32,15 +32,13 @@ I am particularly interested in exploring how data science can be applied to hea
 
 # Career Goals
 
-One of my primary career goals is to develop the technical knowledge and practical experience needed to apply data science to real-world problems, particularly in healthcare and business operations.
+One of my biggest career goals is to use data science to make a meaningful difference in healthcare. Working in healthcare administration has given me a firsthand look at how much data is collected every day and how often important decisions depend on that information. I have seen situations where better access to data and clearer insights could improve efficiency, reduce frustration for patients and staff, and help organizations provide better care. Because of these experiences, I became interested in learning how data can be transformed into information that drives positive change.
 
-Having worked in healthcare administration, I have seen firsthand how much information organizations collect and how valuable that information can be when it is properly analyzed and used. I am interested in learning how data can help identify trends, improve efficiency, reduce operational challenges, and support better decision-making.
+Throughout this course, I have gained a better understanding of what a career in data science looks like and the skills needed to be successful. One assignment that stood out to me was the job posting analysis. As I reviewed different positions, I noticed that employers consistently looked for skills in data analysis, programming, data visualization, and problem-solving. Seeing those expectations helped me connect what I am learning in this program to real career opportunities and reinforced my interest in the field.
 
-As I continue my education, I want to strengthen my skills in programming, statistics, data analysis, and visualization. I also want to gain experience working with real datasets and developing projects that demonstrate my ability to turn information into meaningful insights.
+As I continue my education, I want to build my skills in Python, SQL, statistics, and data visualization. I also want to gain experience working with real datasets and creating projects that solve practical problems. Learning these skills will help me bridge the gap between my healthcare background and my growing technical knowledge.
 
-In the long term, I would like to combine my background in computer science and healthcare administration with my growing data science knowledge to pursue opportunities in data analytics or data science. I am especially interested in healthcare analytics, operations, risk management, and compliance.
-
-I recognize that developing these skills takes time and continued practice, but I am excited about the opportunities ahead. My goal is not simply to learn how to work with data, but to understand how to use it to make a meaningful difference.
+Looking ahead, I hope to combine my experience in healthcare administration with data science to work in healthcare analytics, operations improvement, risk management, or compliance. My goal is not just to analyze data, but to use it to improve processes, support better decisions, and ultimately help organizations serve people more effectively. For me, that is what makes data science such an exciting and rewarding career path.
 
 
 # Projects
