@@ -49,3 +49,7 @@ I am currently developing my data science skills through coursework, hands-on ex
 
 - **GitHub:** [Patricia Brinson](https://brinsonp.github.io/ds-portfolio/)
 - **Email:** brinsonp@oregonstate.edu
+
+## Resume
+
+[View My Resume](Patricia_Brinson_Resume.pdf)
