@@ -52,4 +52,4 @@ I am currently developing my data science skills through coursework, hands-on ex
 
 ## Resume
 
-[View My Resume](Patricia_Brinson_Resume.pdf)
+[View My Resume](Patricia Brinson Resume.pdf)
